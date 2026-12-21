@@ -11,3 +11,5 @@ This project simulates the resolution of deadlocks—situations where processes 
 ==> File: Banker's algorithm simulation: file: Algorithm_Banker_2.cpp.
 
 ==> File: Simulate the deadlock algorithm to identify processes that are permanently stuck: file: System_DeadLock_Detection.cpp
+
+==> File Testing: We have conducted tests using 20 sets of test cases, and the results are documented in the following file: Testing_OS_DLK_10.xlsx
